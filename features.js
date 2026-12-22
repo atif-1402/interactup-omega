@@ -59,7 +59,7 @@
     g.fillStyle=muted;g.font='600 34px Jakarta, sans-serif';g.fillText('My 30-second topic',90,250);
     g.fillStyle=ink;var y=fitText(g,$('#topic-text').textContent,90,340,900,720,70,36,1.23)+46;
     g.fillStyle=ac;g.font='600 34px Jakarta, sans-serif';g.fillText('Then came the curveball',90,y);
-    g.fillStyle=ac;fitText(g,$('#curveball-text').textContent,90,y+54,900,1015,54,26,1.3);
+    g.fillStyle=ac;fitText(g,$('#curveball-text').textContent,90,y+90,900,1015,54,26,1.3);
     for(var i=0;i<45;i++){var h=20+Math.abs(Math.sin(i*.7)*Math.cos(i*.23))*130;g.fillStyle=i%2?ac:tint(.45);g.fillRect(90+i*20,1120-h/2,10,h)}
     g.fillStyle=ink;g.font='800 40px Jakarta, sans-serif';g.fillText('Your turn. Can you do 30 seconds?',90,1270);
     var full=location.href.split(/[?#]/)[0].replace(/\/index\.html?$/,'/'),url=full;
